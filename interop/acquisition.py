@@ -1,13 +1,13 @@
 """Acquire pinned originals independently of their readers. No implicit fallbacks."""
 
-from datetime import datetime, timezone
+import json
+import re
+import time
+from datetime import UTC, datetime
 from hashlib import file_digest
 from http.client import IncompleteRead
-import json
 from pathlib import Path
-import re
 from tempfile import TemporaryDirectory
-import time
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
@@ -26,7 +26,7 @@ def read_spec(path: Path) -> dict:
 
 
 def paths(spec: dict, cache: Path) -> tuple[Path, Path]:
-    suffix = {"application/pdf": ".pdf", "application/zip": ".zip"}[spec["media_type"]]
+    suffix = {"application/pdf": ".pdf", "application/zip": ".zip", "text/html": ".htm"}[spec["media_type"]]
     return cache / (spec["sha256"] + suffix), cache / (spec["sha256"] + ".json")
 
 
@@ -103,7 +103,7 @@ def acquire(spec: dict, cache: Path, *, local: Path | None = None,
                 raise ValueError("Source has no archive URL")
             record = _download(spec["archive_url" if archive else "source_url"], temp, spec["size"])
         verify(temp, spec)
-        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        now = datetime.now(UTC).isoformat(timespec="seconds")
         record.update(sha256=spec["sha256"], retrieved_utc=now if local is None else None,
                       imported_utc=now if local is not None else None, verification="size+sha256")
         meta = Path(work) / receipt.name

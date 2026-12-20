@@ -1,7 +1,7 @@
 """Domain-neutral units, exact evidence offsets and candidate references."""
 
 from collections import defaultdict
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import asdict, dataclass, fields
 from hashlib import sha256
 import re
@@ -76,6 +76,20 @@ class Profile:
     rules: tuple[Rule, ...]
 
 
+def find_hits(text: str, profile: Profile, index: Mapping[str, list[str]]) -> list[dict]:
+    """Scan a single string against an existing collection index."""
+    hits = []
+    for rule in profile.rules:
+        for match in rule.pattern.finditer(text):
+            hit = dict(label=rule.label, start=match.start(), end=match.end(),
+                       surface=match.group())
+            if rule.target is not None:
+                locator = rule.target.format(**match.groupdict())
+                hit.update(target=locator, candidates=index.get(locator, []))
+            hits.append(hit)
+    return sorted(hits, key=lambda h: (h["start"], h["end"], h["label"]))
+
+
 def scan(units: Iterable[Unit], profile: Profile) -> dict:
     """Return all units, including those with no match. Preserve input order."""
     units = list(units)
@@ -86,20 +100,10 @@ def scan(units: Iterable[Unit], profile: Profile) -> dict:
 
     results = []
     for unit in units:
-        hits = []
-        for rule in profile.rules:
-            for match in rule.pattern.finditer(unit.text):
-                hit = dict(label=rule.label, start=match.start(), end=match.end(),
-                           surface=match.group())
-                if rule.target is not None:
-                    locator = rule.target.format(**match.groupdict())
-                    hit.update(target=locator, candidates=index.get(locator, []))
-                hits.append(hit)
-        hits.sort(key=lambda h: (h["start"], h["end"], h["label"]))
         results.append({
             **asdict(unit),
             "text_sha256": sha256(unit.text.encode("utf-8")).hexdigest(),
-            "hits": hits,
+            "hits": find_hits(unit.text, profile, index),
         })
     return {"version": 1, "profile": profile.name, "review_status": "unreviewed",
             "units": results}

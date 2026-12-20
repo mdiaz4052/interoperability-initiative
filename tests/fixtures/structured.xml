@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- An invented title with deliberately repeated paragraph numbers. -->
+<uscDoc xmlns="http://xml.house.gov/schemas/uslm/1.0" identifier="/us/usc/t999">
+  <meta><docPublicationName>Test A</docPublicationName></meta>
+  <main>
+    <title identifier="/us/usc/t999">
+      <chapter identifier="/us/usc/t999/ch3">
+        <section identifier="/us/usc/t999/s31">
+          <num value="31">§ 31.</num><heading><i>Example</i> definitions</heading>
+          <chapeau>In this subchapter:</chapeau>
+          <paragraph identifier="/us/usc/t999/s31/1"><num value="1">(1)</num>
+            <content>The term “Region”, except as otherwise provided, includes Puerto <i>Rico</i><ref class="footnoteRef">5</ref><note>Editorial remark</note>.</content>
+          </paragraph>
+          <paragraph identifier="/us/usc/t999/s31/1"><num value="1">(1)</num>
+            <chapeau>In order for a person to apply—</chapeau>
+            <subparagraph identifier="/us/usc/t999/s31/1/A"><num value="A">(A)</num>
+              <content>See <ref href="/us/usc/t999/s32">sec<i>tion</i> 32</ref>, including tables.</content>
+            </subparagraph>
+            <continuation>Subject to review.</continuation>
+          </paragraph>
+          <paragraph status="reserved"><content>Reserved for Puerto Rico.</content></paragraph>
+          <quotedContent><section identifier="/us/usc/t999/s98"><content>Former wording.</content></section></quotedContent>
+          <notes><note>Editorial text</note></notes>
+        </section>
+        <section identifier="/us/usc/t999/s32">
+          <subsection identifier="/us/usc/t999/s32/a"><num>(a)</num><content>For purposes of this subchapter, the term “Area” means the fifty States.</content></subsection>
+          <subsection identifier="/us/usc/t999/s32/b"><num>(b)</num><content>Puerto Rico is mentioned separately.</content></subsection>
+        </section>
+        <section status="transferred" identifier="/us/usc/t999/s33"><content>Transferred.</content></section>
+        <section identifier="/us/usc/t999/s34"><heading>No body</heading></section>
+      </chapter>
+    </title>
+  </main>
+</uscDoc>

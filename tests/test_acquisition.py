@@ -1,8 +1,8 @@
+import unittest
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
