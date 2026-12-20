@@ -1,4 +1,4 @@
-"""Offline command line interface, run from the repository root."""
+"""Run from the repository root. Only acquire accesses the network."""
 
 import argparse
 from dataclasses import asdict
@@ -8,6 +8,7 @@ from pathlib import Path
 import sys
 from xml.etree.ElementTree import ParseError
 
+from .acquisition import acquire, read_spec
 from .adapters.uslm import iter_sections
 from .core import load_units, scan
 from .profiles import claims, legislation
@@ -39,6 +40,13 @@ def read_uslm(path: Path, source: str, edition: str) -> list[dict]:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
+    fetch = commands.add_parser("acquire", help="Cache a pinned source")
+    fetch.add_argument("spec", type=Path)
+    fetch.add_argument("--cache", type=Path, default=Path("data"))
+    fetch.add_argument("--refresh", action="store_true")
+    origin = fetch.add_mutually_exclusive_group()
+    origin.add_argument("--local", type=Path)
+    origin.add_argument("--archive", action="store_true", help="Use the specified archive URL")
     reader = commands.add_parser("uslm", help="Convert trusted House XML into JSON units")
     reader.add_argument("path", type=Path)
     reader.add_argument("--source", required=True, help="HTTPS source or synthetic urn:example:…")
@@ -49,7 +57,10 @@ def main():
     scanner.add_argument("--json", action="store_true", help="Emit JSON instead of Markdown")
     args = parser.parse_args()
     try:
-        if args.command == "uslm":
+        if args.command == "acquire":
+            output = acquire(read_spec(args.spec), args.cache, local=args.local,
+                             archive=args.archive, refresh=args.refresh)
+        elif args.command == "uslm":
             output = read_uslm(args.path, args.source, args.edition)
         else:
             units = load_units(json.loads(args.path.read_bytes()))
@@ -58,7 +69,7 @@ def main():
                 sys.stdout.write(markdown(output))
                 return
         print(json.dumps(output, indent=2, ensure_ascii=False))
-    except (OSError, ValueError, ParseError) as exc:
+    except (OSError, ValueError, KeyError, ParseError) as exc:
         parser.error(str(exc))
 
 
