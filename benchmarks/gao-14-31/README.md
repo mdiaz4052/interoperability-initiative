@@ -64,3 +64,27 @@ both the mechanism and the need for an amendment open.
 Run `python -m unittest discover -s tests -p "test_gao.py"` from the repo
 root to check the reference data. These tests measure the integrity of the
 CSV. Evaluating an analysis system requires independent predictions.
+
+## Score independent predictions
+
+Save a UTF-8 CSV as `predictions.csv` with exactly two columns. This example
+shows how to record a deliberate abstention.
+
+```csv
+id,prediction
+gao-07,abstain
+```
+
+Use one of the three group codes above or `abstain` once per ID. Keep
+supporting citations and rationale in a separate file keyed by the same IDs.
+From the repository root, run
+
+```sh
+python benchmarks/gao-14-31/score.py predictions.csv
+```
+
+The JSON reports `correct` out of `total` (29), `covered` and the fraction
+`coverage`. Missing IDs and explicit abstentions are listed separately. Both
+count in the abstention column of the confusion matrix, whose rows are GAO
+groups and columns are predictions. Duplicate IDs, unknown IDs, invalid
+labels and the reference CSV header cause an error.
