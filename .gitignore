@@ -1,0 +1,19 @@
+# Reproducible local runs
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local downloads and outputs. Commit only reviewed, redistributable fixtures.
+/data/
+/runs/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
