@@ -12,6 +12,10 @@ El proyecto organiza el análisis disposición por disposición. Queremos que un
 
 El ejemplo usa extractos de publicaciones de 2024. Queda por verificar la vigencia aplicable a cada fecha de análisis. Las cifras de [GAO-14-31](../benchmarks/gao-14-31/) pertenecen al ejercicio histórico de 2014.
 
+## Desde los documentos originales
+
+El [informe de M1](../research/m1/evidence.md) muestra las dos citas del artículo 2 extraídas del PDF de la OGP revisado el 29 de agosto de 2024. La copia archivada conserva la referencia a 1 L.P.R.A. § 882. La búsqueda federal también encontró la definición geográfica del SSI sin exigir que apareciera el nombre de Puerto Rico. La [guía de fuentes](sources.md#reproduce-m1) explica cómo repetir la extracción y el [informe de resultados](m1-results.md) documenta las diferencias entre ediciones.
+
 ## Cómo repetirlo
 
 Desde la carpeta principal del repositorio, con Python 3.11 o posterior, ejecuta estos comandos. En Windows también puedes usar `py -3` si apunta a una versión compatible.

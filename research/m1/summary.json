@@ -1,0 +1,63 @@
+{
+  "documents": 2,
+  "federal": {
+    "sections": 6673,
+    "geographic_candidates": 156,
+    "embedded_refs": 22451,
+    "unclassified_superscripts": 756,
+    "missing_subdivision_ids": 1,
+    "subdivisions": 139587,
+    "repeated_subdivision_ids": 68,
+    "sections_skipped": 2190,
+    "levels": {
+      "subsection": 21896,
+      "paragraph": 45682,
+      "subparagraph": 39953,
+      "clause": 22484,
+      "subclause": 8096,
+      "item": 1337,
+      "subitem": 101,
+      "level": 38
+    },
+    "exclusions": {
+      "sourceCredit": 6673,
+      "notes": 5375,
+      "footnoteRef": 2550,
+      "note": 2413
+    },
+    "skip_reasons": {
+      "repealed": 698,
+      "omitted": 202,
+      "transferred": 909,
+      "quotedContent": 381
+    }
+  },
+  "puerto_rico": {
+    "pages": 16,
+    "articles": 29,
+    "passages": 89,
+    "omitted": [
+      "16",
+      "18"
+    ],
+    "subdivisions": 63,
+    "warnings": [
+      "p. 6 line 48: possible inline (a)",
+      "p. 7 line 24: possible inline (5)",
+      "p. 8 line 21: possible inline (60)",
+      "p. 10 line 11: possible inline (o)"
+    ],
+    "lpra_headings": 22,
+    "body_hits": {
+      "usc_citation": 10,
+      "cfr_citation": 3,
+      "usc_needs_review": 2
+    },
+    "usc_resolution": {
+      "resolved": 10,
+      "unresolved": 0,
+      "ambiguous": 0,
+      "needs_review": 2
+    }
+  }
+}

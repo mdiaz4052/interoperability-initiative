@@ -1,0 +1,66 @@
+[
+  {
+    "publisher": "Oficina de Gerencia y Presupuesto de Puerto Rico, Biblioteca Virtual",
+    "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+    "archive_url": "https://web.archive.org/web/20250612190140id_/https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+    "jurisdiction": "PR",
+    "document": "/pr/ley/2021/64",
+    "language": "es-PR",
+    "edition": "OGP, rev. 2024-08-29",
+    "printed_date": "2021-12-23",
+    "effective_from": null,
+    "effective_to": null,
+    "media_type": "application/pdf",
+    "size": 545664,
+    "sha256": "5c9dfff5bb7d02df2309723ceb7a8ccc832da3278f72a2ededc55ef6271d3bb6",
+    "acquisition": {
+      "method": "https",
+      "url": "https://web.archive.org/web/20250612190140id_/https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+      "final_url": "https://web.archive.org/web/20250612190140id_/https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+      "memento_datetime": "Thu, 12 Jun 2025 19:01:40 GMT",
+      "attempts": 1,
+      "failures": [],
+      "sha256": "5c9dfff5bb7d02df2309723ceb7a8ccc832da3278f72a2ededc55ef6271d3bb6",
+      "retrieved_utc": "2026-12-20T02:08:30+00:00",
+      "imported_utc": null,
+      "verification": "size+sha256"
+    },
+    "title": "Ley de la Oficina de Protección y Defensa de las Personas con Impedimentos de Puerto Rico",
+    "extraction": "interop.ogp/1, pypdf 7.4.2, plain text, NFC",
+    "verification": "PDF size and SHA-256, law number, date and revision"
+  },
+  {
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "source_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc42@119-162not155.zip",
+    "jurisdiction": "US",
+    "document": "/us/usc/t42",
+    "language": "en",
+    "edition": "Public Law 119-162, except Public Law 119-155",
+    "publication": "Online@119-162not155",
+    "effective_from": null,
+    "effective_to": null,
+    "media_type": "application/zip",
+    "size": 18165762,
+    "sha256": "7862ad66f478bef0d588f6cb1d111c6f5aa4151b14b570c04b1aec20776b61a2",
+    "member": {
+      "name": "usc42.xml",
+      "media_type": "application/xml",
+      "size": 113756773,
+      "sha256": "38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879"
+    },
+    "acquisition": {
+      "method": "https",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc42@119-162not155.zip",
+      "final_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc42@119-162not155.zip",
+      "memento_datetime": null,
+      "attempts": 1,
+      "failures": [],
+      "sha256": "7862ad66f478bef0d588f6cb1d111c6f5aa4151b14b570c04b1aec20776b61a2",
+      "retrieved_utc": "2026-12-20T02:08:32+00:00",
+      "imported_utc": null,
+      "verification": "size+sha256"
+    },
+    "extraction": "interop.uslm/2, ElementTree",
+    "verification": "ZIP, member CRC, XML size and SHA-256, title and publication"
+  }
+]

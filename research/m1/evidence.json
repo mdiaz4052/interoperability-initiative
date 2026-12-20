@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "review_status": "unreviewed",
+  "sources": [
+    {
+      "document": "/pr/ley/2021/64",
+      "edition": "OGP, rev. 2024-08-29",
+      "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+      "archive_url": "https://web.archive.org/web/20250612190140id_/https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+      "digest": "5c9dfff5bb7d02df2309723ceb7a8ccc832da3278f72a2ededc55ef6271d3bb6"
+    },
+    {
+      "document": "/us/usc/t42",
+      "edition": "Public Law 119-162, except Public Law 119-155",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/162not155/xml_usc42@119-162not155.zip",
+      "archive_url": null,
+      "digest": "38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879"
+    }
+  ],
+  "passages": [
+    {
+      "locator": "/pr/ley/2021/64/art/2",
+      "id": "/pr/ley/2021/64/art/2@5c9dfff5bb7d02df2309723ceb7a8ccc832da3278f72a2ededc55ef6271d3bb6",
+      "article": "2",
+      "heading": {
+        "text": "Artículo 2. — Definiciones. (1 L.P.R.A. § 882)",
+        "lines": [
+          {
+            "page": 4,
+            "line": 11,
+            "start": 0,
+            "end": 46
+          }
+        ],
+        "lpra": [
+          {
+            "start": 29,
+            "end": 45,
+            "surface": "1 L.P.R.A. § 882"
+          }
+        ]
+      },
+      "subdivision": "",
+      "text": "Esta Ley adoptará para la operación de la Oficina, las definiciones que establece el Developmental Disabilities Assistance and Bill of Rights Act of 2000, Ley Pública 106–402, 42 USC 15002. Sec 102. Además los siguientes términos significarán:",
+      "lines": [
+        {
+          "page": 4,
+          "line": 13,
+          "start": 0,
+          "end": 84
+        },
+        {
+          "page": 4,
+          "line": 14,
+          "start": 85,
+          "end": 178
+        },
+        {
+          "page": 4,
+          "line": 15,
+          "start": 179,
+          "end": 243
+        }
+      ],
+      "text_sha256": "1eec1ae02871836872211dfc29cbfe297c746c2e71022150b65921715e5c6651",
+      "citations": [
+        {
+          "label": "usc_citation",
+          "start": 176,
+          "end": 188,
+          "surface": "42 USC 15002",
+          "target": "/us/usc/t42/s15002",
+          "candidates": [
+            "/us/usc/t42/s15002@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879"
+          ],
+          "status": "resolved"
+        }
+      ]
+    },
+    {
+      "locator": "/pr/ley/2021/64/art/2/d",
+      "id": "/pr/ley/2021/64/art/2/d@5c9dfff5bb7d02df2309723ceb7a8ccc832da3278f72a2ededc55ef6271d3bb6",
+      "article": "2",
+      "heading": {
+        "text": "Artículo 2. — Definiciones. (1 L.P.R.A. § 882)",
+        "lines": [
+          {
+            "page": 4,
+            "line": 11,
+            "start": 0,
+            "end": 46
+          }
+        ],
+        "lpra": [
+          {
+            "start": 29,
+            "end": 45,
+            "surface": "1 L.P.R.A. § 882"
+          }
+        ]
+      },
+      "subdivision": "d",
+      "text": "d. Oficina: significa, la Oficina de Protección y Defensa de las Personas con Impedimentos de Puerto Rico, que será el ente creado y reconocido mediante esta Ley, para la Protección y Defensa de las Personas con Impedimentos conforme establece la Ley de Protección y Defensa de las Personas con Impedimentos del 2000, 42 USC § 15043.",
+      "lines": [
+        {
+          "page": 4,
+          "line": 26,
+          "start": 0,
+          "end": 93
+        },
+        {
+          "page": 4,
+          "line": 27,
+          "start": 94,
+          "end": 183
+        },
+        {
+          "page": 4,
+          "line": 28,
+          "start": 184,
+          "end": 274
+        },
+        {
+          "page": 4,
+          "line": 29,
+          "start": 275,
+          "end": 333
+        }
+      ],
+      "text_sha256": "ed6d9eddcedab69826e182007cb4602078007b190e73bfd8f35e2c35ea60307d",
+      "citations": [
+        {
+          "label": "usc_citation",
+          "start": 318,
+          "end": 332,
+          "surface": "42 USC § 15043",
+          "target": "/us/usc/t42/s15043",
+          "candidates": [
+            "/us/usc/t42/s15043@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879"
+          ],
+          "status": "resolved"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "/us/usc/t42/s15002@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879",
+      "locator": "/us/usc/t42/s15002",
+      "linked": true,
+      "heading": "Definitions",
+      "ancestors": [
+        "/us/usc/t42",
+        "/us/usc/t42/ch144",
+        "/us/usc/t42/ch144/schI",
+        "/us/usc/t42/ch144/schI/ptA"
+      ],
+      "section_sha256": "513576092b9eec8e06e644dbe9f17e2026a9647a77e66af45c9948033ac01520",
+      "observations": [
+        {
+          "kind": "candidate_definition",
+          "locator": "/us/usc/t42/s15002/28",
+          "match": {
+            "span_index": 105,
+            "term": "State",
+            "predicate": "includes",
+            "start": 15039,
+            "end": 15328,
+            "clues": [
+              "pr_name"
+            ]
+          },
+          "introductions": [
+            {
+              "start": 0,
+              "end": 19,
+              "text": "In this subchapter:",
+              "hits": [
+                {
+                  "label": "scope",
+                  "start": 0,
+                  "end": 18,
+                  "surface": "In this subchapter"
+                }
+              ]
+            }
+          ],
+          "start": 15028,
+          "end": 15329,
+          "text": "(28) State The term “State”, except as otherwise provided, includes, in addition to each of the several States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the United States Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands.",
+          "hits": [
+            {
+              "label": "exception",
+              "start": 29,
+              "end": 57,
+              "surface": "except as otherwise provided"
+            },
+            {
+              "label": "definition",
+              "start": 59,
+              "end": 67,
+              "surface": "includes"
+            },
+            {
+              "label": "pr_name",
+              "start": 179,
+              "end": 190,
+              "surface": "Puerto Rico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "/us/usc/t42/s15043@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879",
+      "locator": "/us/usc/t42/s15043",
+      "linked": true,
+      "heading": "System required",
+      "ancestors": [
+        "/us/usc/t42",
+        "/us/usc/t42/ch144",
+        "/us/usc/t42/ch144/schI",
+        "/us/usc/t42/ch144/schI/ptC"
+      ],
+      "section_sha256": "164e879b32b681de7eaeadeef700af2a1b4a687941e76495b6f9907ef793b938",
+      "observations": [
+        {
+          "kind": "condition_wording",
+          "locator": "/us/usc/t42/s15043/a",
+          "span_index": 1,
+          "start": 20,
+          "end": 91,
+          "text": "In order for a State to receive an allotment under part B or this part—",
+          "hits": [
+            {
+              "label": "condition",
+              "start": 0,
+              "end": 12,
+              "surface": "In order for"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "/us/usc/t42/s1382c@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879",
+      "locator": "/us/usc/t42/s1382c",
+      "linked": false,
+      "heading": "Definitions",
+      "ancestors": [
+        "/us/usc/t42",
+        "/us/usc/t42/ch7",
+        "/us/usc/t42/ch7/schXVI",
+        "/us/usc/t42/ch7/schXVI/ptA"
+      ],
+      "section_sha256": "7a8ec7853c6a0e45d4be53e3720382fc1767a428f099310536f56838a3c3004b",
+      "observations": [
+        {
+          "kind": "candidate_definition",
+          "locator": "/us/usc/t42/s1382c/e",
+          "match": {
+            "span_index": 77,
+            "term": "United States",
+            "predicate": "means",
+            "start": 18692,
+            "end": 18801,
+            "clues": [
+              "state_count"
+            ]
+          },
+          "introductions": [],
+          "start": 18655,
+          "end": 18802,
+          "text": "(e) For purposes of this subchapter, the term “United States”, when used in a geographical sense, means the 50 States and the District of Columbia.",
+          "hits": [
+            {
+              "label": "scope",
+              "start": 4,
+              "end": 35,
+              "surface": "For purposes of this subchapter"
+            },
+            {
+              "label": "definition",
+              "start": 98,
+              "end": 103,
+              "surface": "means"
+            },
+            {
+              "label": "state_count",
+              "start": 108,
+              "end": 117,
+              "surface": "50 States"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

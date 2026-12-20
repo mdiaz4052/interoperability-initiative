@@ -13,6 +13,8 @@ The pilot demonstrates these mechanics. Coverage of Puerto Rican or federal law 
 
 ## 1 · Reproduce the first links from source files
 
+**Completed for the pinned inputs.** See the [measurements and discrepancies](m1-results.md) and the [source-derived report](../research/m1/evidence.md).
+
 **Question.** Can we recover the article 2 citations directly from the Spanish PDF and find their counterparts in an actual House Title 42 release?
 
 1. Follow the [source guide](sources.md). Save the original OGP PDF and one identified Title 42 XML release. Record versions and hashes. If a release differs from the example, compare the actual wording before using it.

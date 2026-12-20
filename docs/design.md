@@ -26,7 +26,18 @@ flowchart TD
   H --> I["Impact register and change history"]
 ```
 
-The current software ends at matched spans and candidate citations. The remaining steps describe the research workflow. The review exercise is written by hand. All commands work without network calls.
+The software extracts spans, joins explicit section citations and identifies some candidate geographic definitions. A reviewer still determines meaning and effect. The worked review is written by hand. Downloading is separate from offline parsing and analysis.
+
+### Source-derived runs
+
+The [M1 commands](sources.md#reproduce-m1) use the same matching function as the v1 scanner. A small locator index allows the source readers to stream one federal section at a time. The original v1 inputs and reports remain available. Richer source records preserve the information needed to inspect a join.
+
+- A PDF passage has a law, article, optional subdivision path, normalized text and a page and line map. Its identity includes the PDF hash. The heading and any LPRA reference stay separate from body citations.
+- A federal record has a section locator, XML member hash and ordered spans. A span's parent is an index into that section's span array. A source identifier can repeat. Use the section identity and span index to distinguish occurrences. A chapeau is the introductory wording that precedes a list.
+- A join uses an explicit USC locator. Zero, one and multiple candidates are unresolved, resolved and ambiguous respectively. A resolved section provides a place to look. The citation alone cannot establish incorporation of any particular subdivision.
+- The geographic rule looks for a quoted term, a possible intervening qualifier, and *means* or *includes* followed by a name or fixed count in the same clause. The reader can inspect the containing subdivision and preceding ancestor introductions. Exceptions, scope and legal operation require review.
+
+The [report selection](../research/m1/selection.json) applies to completed results. It supplies no citation targets to either adapter or to the resolver. The [independent annual check](../research/m1/verify.py) operates after the original run.
 
 ### What the core knows
 
@@ -53,7 +64,7 @@ A citation hit also carries a normalized `target` and a list of candidate unit I
 
 The scanner only applies the chosen rules. It does not globally replace words or merge a translation with the original.
 
-- **Legislation** recognizes selected English and Spanish expressions, direct USC references, geographic language, scope, conditions and exceptions. It can locate a simple reference such as `42 USC 15002` or `42 U.S.C. § 1382c(e)`. Subdivisions remain visible in the original match. Plural section symbols and dashed references trigger a review marker on the prefix. Lists, relative references, amended text and implicit definitions require further work.
+- **Legislation** recognizes selected English and Spanish expressions, USC references, LPRA and CFR occurrences, geographic language, scope, conditions and exceptions. Subdivisions remain visible in the original match. Plural section symbols, dashed references and common list or range connectors trigger review. Relative references, complex lists, amended text and implicit definitions require further work.
 - **Claims** groups search terms such as *temperature sensor* and *sonda térmica*. It retains the matched expression, location phrase and negation separately. The [exercise](../examples/claims.md) deliberately makes the wrong arrangement easy to retrieve. No direction, disclosure or patentability determination is produced.
 
 Rules and aliases live in [profiles](../interop/profiles/). Add the smallest positive case and a plausible false match before expanding a vocabulary. Record which domain and language a term belongs to. A broad family of terms helps recall. Alternatives such as *upstream* and *downstream* require opposite interpretations.
