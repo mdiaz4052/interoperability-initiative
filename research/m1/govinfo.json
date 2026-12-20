@@ -1,0 +1,23 @@
+[
+  {
+    "document": "/us/usc/t42/s15002",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partA-sec15002.htm",
+    "media_type": "text/html",
+    "size": 23504,
+    "sha256": "51a5dcc00b92bbdce30844773c8aa71dde10fc3f3a86242bf3b30cb2253743bb"
+  },
+  {
+    "document": "/us/usc/t42/s15043",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partC-sec15043.htm",
+    "media_type": "text/html",
+    "size": 14967,
+    "sha256": "fe5a9373bc21c0b111edc89071dcf137f3d6eecf6717304a14f3cfcbe05e9c6d"
+  },
+  {
+    "document": "/us/usc/t42/s1382c",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm",
+    "media_type": "text/html",
+    "size": 59402,
+    "sha256": "12d3636371c861fb005dabd9a2f302d24d2b0ebd04780a48254ced4e894f429b"
+  }
+]

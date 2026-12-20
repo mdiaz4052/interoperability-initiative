@@ -1,0 +1,55 @@
+{
+  "purpose": "Direct access attempts and comparison copies outside the main run",
+  "jurisdiction": "PR",
+  "document": "/pr/ley/2021/64",
+  "language": "es-PR",
+  "media_type": "application/pdf",
+  "effective_from": null,
+  "effective_to": null,
+  "inspection": "Python 3.13.17, pypdf 7.4.2, rendered page review with Poppler",
+  "direct_access": [
+    {
+      "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf",
+      "failures": [
+        "curl timeout after 12 s",
+        "curl timeout after 12 s",
+        "curl timeout after 12 s",
+        "urllib timeout after 18 s",
+        "urllib connection timeout after 21 s"
+      ]
+    },
+    {
+      "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/64-2021.pdf",
+      "failures": [
+        "urllib timeout after 18 s"
+      ]
+    }
+  ],
+  "copies": [
+    {
+      "publisher": "Oficina de Gerencia y Presupuesto de Puerto Rico, Biblioteca Virtual",
+      "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/64-2021.pdf",
+      "acquired_from": "https://web.archive.org/web/20250717085038id_/https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/64-2021.pdf",
+      "retrieved_utc": "2026-12-20T02:07:06Z",
+      "edition": "OGP, rev. 2024-08-29",
+      "size": 545664,
+      "sha256": "5c9dfff5bb7d02df2309723ceb7a8ccc832da3278f72a2ededc55ef6271d3bb6",
+      "verification": "Matches the PDF captured at the primary OGP URL",
+      "article_2_links": [
+        "https://www.govinfo.gov/content/pkg/USCODE-2019-title42/pdf/USCODE-2019-title42-chap144.pdf",
+        "https://www.govinfo.gov/content/pkg/USCODE-2019-title42/pdf/USCODE-2019-title42-chap144-subchapI-partC.pdf"
+      ]
+    },
+    {
+      "publisher": "Oficina de Gerencia y Presupuesto, hosted by OPDPI",
+      "source_url": "https://docs.pr.gov/files/OPDPI-Oficina_Proteccion_Defensa/Ley6421.pdf",
+      "retrieved_utc": "2026-12-20T02:04:03Z",
+      "edition": "OGP, rev. 2022-01-19",
+      "printed_date": "2021-12-13",
+      "pages": 17,
+      "size": 491193,
+      "sha256": "eea52b2a26c1c6a18c3ced82860411261ac998448c473be7cdb649e37ee434a5",
+      "verification": "Excluded after checking title page, Article 2 and revision against the requested source"
+    }
+  ]
+}

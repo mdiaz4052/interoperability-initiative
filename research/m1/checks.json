@@ -1,0 +1,124 @@
+{
+  "publisher": "U.S. Government Publishing Office, GovInfo",
+  "jurisdiction": "US",
+  "language": "en",
+  "edition": "USC 2024",
+  "extraction": "verify/1, HTML statute field",
+  "effective_from": null,
+  "effective_to": null,
+  "comparisons": [
+    {
+      "document": "/us/usc/t42/s15002",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partA-sec15002.htm",
+      "media_type": "text/html",
+      "size": 23504,
+      "sha256": "51a5dcc00b92bbdce30844773c8aa71dde10fc3f3a86242bf3b30cb2253743bb",
+      "acquisition": {
+        "method": "https",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partA-sec15002.htm",
+        "final_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partA-sec15002.htm",
+        "memento_datetime": null,
+        "attempts": 1,
+        "failures": [],
+        "sha256": "51a5dcc00b92bbdce30844773c8aa71dde10fc3f3a86242bf3b30cb2253743bb",
+        "retrieved_utc": "2026-12-20T02:18:50+00:00",
+        "imported_utc": null,
+        "verification": "size+sha256"
+      },
+      "linked_markers_removed": 0,
+      "annual_normalized_sha256": "89c8c2c3a309d02b2a1a74c01d994d63094f5e8725fe9e79be565accf74875f8",
+      "house_normalized_sha256": "89c8c2c3a309d02b2a1a74c01d994d63094f5e8725fe9e79be565accf74875f8",
+      "equal": true
+    },
+    {
+      "document": "/us/usc/t42/s15043",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partC-sec15043.htm",
+      "media_type": "text/html",
+      "size": 14967,
+      "sha256": "fe5a9373bc21c0b111edc89071dcf137f3d6eecf6717304a14f3cfcbe05e9c6d",
+      "acquisition": {
+        "method": "https",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partC-sec15043.htm",
+        "final_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partC-sec15043.htm",
+        "memento_datetime": null,
+        "attempts": 1,
+        "failures": [],
+        "sha256": "fe5a9373bc21c0b111edc89071dcf137f3d6eecf6717304a14f3cfcbe05e9c6d",
+        "retrieved_utc": "2026-12-20T02:18:50+00:00",
+        "imported_utc": null,
+        "verification": "size+sha256"
+      },
+      "linked_markers_removed": 1,
+      "annual_normalized_sha256": "8f198a42dea136d87d03d21bd4d09a4f05b3a7e15316f84a42d77292ccf643a1",
+      "house_normalized_sha256": "8f198a42dea136d87d03d21bd4d09a4f05b3a7e15316f84a42d77292ccf643a1",
+      "equal": true
+    },
+    {
+      "document": "/us/usc/t42/s1382c",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm",
+      "media_type": "text/html",
+      "size": 59402,
+      "sha256": "12d3636371c861fb005dabd9a2f302d24d2b0ebd04780a48254ced4e894f429b",
+      "acquisition": {
+        "method": "https",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm",
+        "final_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm",
+        "memento_datetime": null,
+        "attempts": 1,
+        "failures": [],
+        "sha256": "12d3636371c861fb005dabd9a2f302d24d2b0ebd04780a48254ced4e894f429b",
+        "retrieved_utc": "2026-12-20T02:18:50+00:00",
+        "imported_utc": null,
+        "verification": "size+sha256"
+      },
+      "linked_markers_removed": 0,
+      "annual_normalized_sha256": "c494da2b321a2ba4d308d3505923252bb2631ec667662dea6e66a87cf613e842",
+      "house_normalized_sha256": "c494da2b321a2ba4d308d3505923252bb2631ec667662dea6e66a87cf613e842",
+      "equal": true
+    }
+  ],
+  "controls": [
+    {
+      "locator": "/pr/ley/2021/64/art/2",
+      "surface": "42 USC 15002",
+      "house": {
+        "status": "resolved",
+        "candidates": [
+          "/us/usc/t42/s15002@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879"
+        ]
+      },
+      "removed": {
+        "status": "unresolved",
+        "candidates": []
+      },
+      "both": {
+        "status": "ambiguous",
+        "candidates": [
+          "/us/usc/t42/s15002@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879",
+          "/us/usc/t42/s15002@51a5dcc00b92bbdce30844773c8aa71dde10fc3f3a86242bf3b30cb2253743bb"
+        ]
+      }
+    },
+    {
+      "locator": "/pr/ley/2021/64/art/2/d",
+      "surface": "42 USC § 15043",
+      "house": {
+        "status": "resolved",
+        "candidates": [
+          "/us/usc/t42/s15043@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879"
+        ]
+      },
+      "removed": {
+        "status": "unresolved",
+        "candidates": []
+      },
+      "both": {
+        "status": "ambiguous",
+        "candidates": [
+          "/us/usc/t42/s15043@38c65900c645205dbb2ba10fdc11081235f05b5d846cbee18bf77dd068661879",
+          "/us/usc/t42/s15043@fe5a9373bc21c0b111edc89071dcf137f3d6eecf6717304a14f3cfcbe05e9c6d"
+        ]
+      }
+    }
+  ]
+}

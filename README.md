@@ -17,6 +17,12 @@ This public research project compares Puerto Rican and federal law at the level 
 
 These examples use five short, manually selected excerpts from 2024 publications. They demonstrate retrieval. Which laws would require amendment remains an open research question, including the possibility that no change is needed.
 
+## Reproduce the links from the original documents
+
+The [M1 evidence report](research/m1/evidence.md) follows both Article 2 citations from the Spanish PDF into a full House Title 42 release. It also shows the SSI definition found independently of those links. [Results and limitations](docs/m1-results.md) include a comparison with three GovInfo 2024 sections and tests with missing and competing editions.
+
+Follow the [source guide](docs/sources.md#reproduce-m1) to download verified files or import local copies. The PDF reader is optional. Only acquisition needs network access after installation.
+
 ## Run locally
 
 Use Python 3.11 or newer from the repository root. The pilot runs offline with the standard library. On Windows, `py -3` can replace `python` when it selects a supported version.
@@ -34,14 +40,15 @@ The [second example](examples/claims.md) uses a fictional claim and three invent
 
 | Path | What is there |
 | --- | --- |
-| [interop/](interop/) | Scanner, Markdown rendering, local House USLM XML reader and two rule profiles |
+| [interop/](interop/) | Source acquisition, OGP and House USLM readers, scanner, reports and two rule profiles |
+| [sources/](sources/) and [research/m1/](research/m1/) | Source pins, observed provenance, selected evidence and comparison checks |
 | [schemas/](schemas/) | Versioned JSON input format |
 | [examples/](examples/) | Editable inputs, reproducible reports and an illustrative human review exercise |
 | [benchmarks/gao-14-31/](benchmarks/gao-14-31/) | 29 historical program assessments from GAO, with page references and evaluation guidance |
 | [docs/](docs/) | System design, research method, source register and next experiments |
 | [tests/](tests/) | Offline unit, integration and data integrity checks |
 
-**Current limits.** There is no automated Puerto Rico PDF ingestion, corpus-wide coverage estimate, deployed LLM, or determination of legal effect. The XML reader has been exercised on a synthetic fixture. The [roadmap](docs/roadmap.md) starts with validating real source files and measuring omissions.
+**Current limits.** One OGP compilation and one Title 42 release establish feasibility. The rules have no general accuracy estimate. They leave legal effect and the applicable edition for a reviewer. The [roadmap](docs/roadmap.md) describes the next evaluation.
 
 ## Contributing
 
