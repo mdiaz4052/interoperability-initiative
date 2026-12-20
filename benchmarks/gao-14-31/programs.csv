@@ -1,0 +1,30 @@
+id,program,group,printed_page
+gao-01,Social Security old-age and survivors benefits,likely_unchanged,15
+gao-02,Medicare,likely_change,15
+gao-03,Medicaid,likely_change,15
+gao-04,Social Security Disability Insurance (SSDI),likely_unchanged,16
+gao-05,Unemployment insurance,likely_unchanged,16
+gao-06,Supplemental Nutrition Assistance Program (SNAP),likely_change,16
+gao-07,Supplemental Security Income (SSI),likely_change,16
+gao-08,Veterans disability compensation,likely_unchanged,17
+gao-09,Federal-aid highways,likely_change,17
+gao-10,Deposit insurance,likely_unchanged,17
+gao-11,NIH extramural research,likely_unchanged,17
+gao-12,Pell Grants,likely_change,18
+gao-13,Section 8 tenant-based housing assistance,indirect_eligibility,18
+gao-14,Temporary Assistance for Needy Families (TANF),likely_change,18
+gao-15,Title I grants to local educational agencies,likely_change,18
+gao-16,Special education grants to states,likely_unchanged,19
+gao-17,Railroad workers' social insurance,likely_unchanged,19
+gao-18,Children's Health Insurance Program (CHIP),likely_change,19
+gao-19,Mutual mortgage insurance,likely_unchanged,19
+gao-20,National School Lunch Program,likely_unchanged,19
+gao-21,Section 8 project-based housing assistance,indirect_eligibility,20
+gao-22,"Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)",indirect_eligibility,20
+gao-23,Head Start,likely_unchanged,20
+gao-24,Post-9/11 GI Bill,likely_change,20
+gao-25,Public Housing Operating Fund,likely_unchanged,21
+gao-26,Public assistance grants for presidentially declared disasters,likely_unchanged,21
+gao-27,Federal direct student loans,likely_change,21
+gao-28,Public Housing Capital Fund,likely_unchanged,21
+gao-29,Central Liquidity Facility,likely_unchanged,21
