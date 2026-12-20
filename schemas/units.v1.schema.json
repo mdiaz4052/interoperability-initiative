@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Interoperability Initiative — input units v1",
+  "description": "Array order is preserved. Unique unit IDs and URL hosts are checked in Python.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "locator", "pinpoint", "language", "source", "edition", "kind", "text"],
+    "properties": {
+      "id": {"$ref": "#/$defs/nonblank"},
+      "locator": {"$ref": "#/$defs/nonblank"},
+      "pinpoint": {"$ref": "#/$defs/nonblank"},
+      "language": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"},
+      "source": {"type": "string"},
+      "edition": {"$ref": "#/$defs/nonblank"},
+      "kind": {"enum": ["excerpt", "uslm_section", "synthetic"]},
+      "text": {"$ref": "#/$defs/nonblank"}
+    },
+    "if": {"properties": {"kind": {"const": "synthetic"}}},
+    "then": {"properties": {"source": {"pattern": "^urn:example:"}}},
+    "else": {"properties": {"source": {"pattern": "^https://[^\\s<>]+$"}}}
+  },
+  "$defs": {
+    "nonblank": {"type": "string", "pattern": "\\S"}
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "limitation-1b",
+    "locator": "/example/claim/1/b",
+    "pinpoint": "Fictional claim 1, limitation (b)",
+    "language": "en",
+    "source": "urn:example:claim-1",
+    "edition": "exercise 1",
+    "kind": "synthetic",
+    "text": "a temperature sensor positioned upstream of the valve"
+  },
+  {
+    "id": "reference-a",
+    "locator": "/example/a/3",
+    "pinpoint": "Fictional reference A, paragraph 3",
+    "language": "es",
+    "source": "urn:example:reference-a",
+    "edition": "exercise 1",
+    "kind": "synthetic",
+    "text": "La sonda térmica está aguas abajo de la válvula."
+  },
+  {
+    "id": "reference-b",
+    "locator": "/example/b/6",
+    "pinpoint": "Fictional reference B, paragraph 6",
+    "language": "en",
+    "source": "urn:example:reference-b",
+    "edition": "exercise 1",
+    "kind": "synthetic",
+    "text": "The thermal probe is upstream of the valve."
+  },
+  {
+    "id": "reference-c",
+    "locator": "/example/c/2",
+    "pinpoint": "Fictional reference C, paragraph 2",
+    "language": "en",
+    "source": "urn:example:reference-c",
+    "edition": "exercise 1",
+    "kind": "synthetic",
+    "text": "There is no temperature sensor upstream of the valve."
+  }
+]

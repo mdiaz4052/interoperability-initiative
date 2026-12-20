@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic parser fixture. Title 999 and its contents are fictional. -->
+<uscDoc xmlns="http://xml.house.gov/schemas/uslm/1.0">
+  <main>
+    <title identifier="/us/usc/t999">
+      <toc><section identifier="/us/usc/t999/s0"><content>Index only</content></section></toc>
+      <section identifier="/us/usc/t999/s1">
+        <num value="1">§ 1.</num>
+        <heading>Example <i>scope</i></heading>
+        <chapeau>For this <ref href="/us/usc/t999">title</ref>,</chapeau>
+        <subsection><num>(a)</num><content>the <i>ex</i>ample includes Puerto&#160;Rico<note>Editorial</note>.</content></subsection>
+        <subsection><num>(b)</num><content>See <ref href="/us/usc/t999/s2">section 2</ref>.</content></subsection>
+        <subsection status="repealed"><content>Discarded text</content></subsection>
+        <sourceCredit>Source credit only</sourceCredit>
+        <notes><note>Former law</note></notes>
+        <quotedContent><section identifier="/us/usc/t999/s3"><content>Old text</content></section></quotedContent>
+      </section>
+      <section identifier="/us/usc/t999/s2"><content><p>First.</p><p>Second.</p></content></section>
+      <section identifier="/us/usc/t999/s3" status="reserved"><content>Reserved</content></section>
+      <section identifier="/us/usc/t999/s4" status="repealed"><content>Repealed</content></section>
+      <section identifier="/us/usc/t999/s5"><num>§ 5.</num><heading>Heading only</heading></section>
+      <notes><section identifier="/us/usc/t999/s6"><content>Historical note</content></section></notes>
+    </title>
+  </main>
+</uscDoc>

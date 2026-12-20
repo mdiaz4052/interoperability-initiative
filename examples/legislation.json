@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pr-64-art2",
+    "locator": "/pr/ley/2021/64/art/2",
+    "pinpoint": "Ley 64-2021, art. 2, apertura · 1 L.P.R.A. § 882 · p. 4",
+    "language": "es-PR",
+    "source": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf#page=4",
+    "edition": "OGP, rev. 2024-08-29",
+    "kind": "excerpt",
+    "text": "Esta Ley adoptará para la operación de la Oficina, las definiciones […] Ley Pública 106-402, 42 USC 15002."
+  },
+  {
+    "id": "pr-64-art2-d",
+    "locator": "/pr/ley/2021/64/art/2/d",
+    "pinpoint": "Ley 64-2021, art. 2(d) · 1 L.P.R.A. § 882 · p. 4",
+    "language": "es-PR",
+    "source": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/64-2021.pdf#page=4",
+    "edition": "OGP, rev. 2024-08-29",
+    "kind": "excerpt",
+    "text": "del 2000, 42 USC § 15043."
+  },
+  {
+    "id": "usc-15002-28",
+    "locator": "/us/usc/t42/s15002",
+    "pinpoint": "42 U.S.C. § 15002, opening and (28)",
+    "language": "en",
+    "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partA-sec15002.htm",
+    "edition": "USC 2024",
+    "kind": "excerpt",
+    "text": "In this subchapter: […] The term \"State\", except as otherwise provided, includes, […] the Commonwealth of Puerto Rico, […]"
+  },
+  {
+    "id": "usc-15043-a",
+    "locator": "/us/usc/t42/s15043",
+    "pinpoint": "42 U.S.C. § 15043(a), opening condition",
+    "language": "en",
+    "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap144-subchapI-partC-sec15043.htm",
+    "edition": "USC 2024",
+    "kind": "excerpt",
+    "text": "In order for a State to receive an allotment under part B or this part—"
+  },
+  {
+    "id": "usc-1382c-e",
+    "locator": "/us/usc/t42/s1382c",
+    "pinpoint": "42 U.S.C. § 1382c(e) · SSI",
+    "language": "en",
+    "source": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm",
+    "edition": "USC 2024",
+    "kind": "excerpt",
+    "text": "For purposes of this subchapter, the term \"United States\", when used in a geographical sense, means the 50 States and the District of Columbia."
+  }
+]
